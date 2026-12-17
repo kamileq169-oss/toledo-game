@@ -1,6 +1,6 @@
 TARGET = SEATFREERIDE
-OBJS = src/main.o src/game.o src/render.o src/model.o src/physics.o src/world.o \
-       src/cars.o src/drift.o src/audio.o src/fx.o src/save.o
+OBJS = main.o game.o render.o model.o physics.o world.o \
+       cars.o drift.o audio.o fx.o save.o
 
 INCDIR =
 CFLAGS = -O2 -G0 -Wall -ffast-math -fno-strict-aliasing -std=gnu99 -DSFR_PSP
